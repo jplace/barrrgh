@@ -6,7 +6,7 @@ ingredientTags:
   - rum
   - creme de cacao
   - banana liqueur
-  - angosture bitters
+  - angostura bitters
 ingredients:
   - 2 ounces aged Jamican rum
   - ¼ ounce creme de cacao
